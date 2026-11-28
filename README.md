@@ -12,8 +12,7 @@ I'm a software developer with a strong passion for creating visually appealing a
 
 - 📫 Social links
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=flat&logo=linkedin&logoColor=white)](LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=googlechrome&logoColor=white)](PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-ragab-209738451)
 
 ### 🛠 Technologies that I work with
 
