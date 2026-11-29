@@ -23,6 +23,6 @@ I'm a software developer with a strong passion for creating visually appealing a
 ![React](https://img.shields.io/badge/-React-000000?style=flat&logo=react)
 ![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=far3an&layout=compact)](https://github.com/far3an)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=far3an&layout=compact&cache_bust=1)](https://github.com/far3an)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=far3an&style=for-the-badge)
